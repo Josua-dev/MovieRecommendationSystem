@@ -1,0 +1,51 @@
+movieId,title,genres
+1,Avatar,Action|Adventure|Sci-Fi
+2,Titanic,Drama|Romance
+3,Inception,Action|Sci-Fi|Thriller
+4,Interstellar,Adventure|Drama|Sci-Fi
+5,The Dark Knight,Action|Crime|Drama
+6,Avengers: Endgame,Action|Adventure|Sci-Fi
+7,Star Wars: A New Hope,Action|Adventure|Sci-Fi
+8,Jurassic Park,Adventure|Sci-Fi|Thriller
+9,The Matrix,Action|Sci-Fi
+10,Forrest Gump,Drama|Romance
+11,The Shawshank Redemption,Drama
+12,The Lion King,Animation|Adventure|Drama
+13,Pulp Fiction,Crime|Drama|Thriller
+14,Goodfellas,Biography|Crime|Drama
+15,Fight Club,Drama|Mystery|Thriller
+16,The Silence of the Lambs,Crime|Drama|Horror
+17,Schindlers List,Biography|Drama|History
+18,The Godfather,Crime|Drama
+19,Gladiator,Action|Adventure|Drama
+20,Braveheart,Biography|Drama|History
+21,Saving Private Ryan,Drama|History|War
+22,Cast Away,Adventure|Drama
+23,The Truman Show,Comedy|Drama|Sci-Fi
+24,Memento,Mystery|Thriller
+25,Se7en,Crime|Drama|Mystery
+26,Iron Man,Action|Adventure|Sci-Fi
+27,Thor,Action|Adventure|Fantasy
+28,Black Panther,Action|Adventure|Sci-Fi
+29,Spider-Man: No Way Home,Action|Adventure|Fantasy
+30,Doctor Strange,Action|Adventure|Fantasy
+31,Guardians of the Galaxy,Action|Adventure|Comedy
+32,The Avengers,Action|Adventure|Sci-Fi
+33,Captain America,Action|Adventure|Sci-Fi
+34,Ant-Man,Action|Adventure|Comedy
+35,Black Widow,Action|Adventure|Thriller
+36,Toy Story,Animation|Adventure|Comedy
+37,Finding Nemo,Animation|Adventure|Comedy
+38,The Incredibles,Animation|Action|Adventure
+39,WALL-E,Animation|Adventure|Family
+40,Up,Animation|Adventure|Comedy
+41,Shrek,Animation|Adventure|Comedy
+42,Frozen,Animation|Adventure|Comedy
+43,Moana,Animation|Adventure|Comedy
+44,Coco,Animation|Adventure|Family
+45,Zootopia,Animation|Adventure|Comedy
+46,The Dark Knight Rises,Action|Crime|Drama
+47,Batman Begins,Action|Crime|Drama
+48,Man of Steel,Action|Adventure|Sci-Fi
+49,Wonder Woman,Action|Adventure|Fantasy
+50,Aquaman,Action|Adventure|Fantasy
